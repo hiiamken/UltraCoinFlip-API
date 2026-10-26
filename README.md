@@ -5,7 +5,7 @@
 **Public API for [UltraCoinFlip]([https://www.spigotmc.org/resources/ultracoinflip.00000/](https://www.spigotmc.org/resources/%E2%AD%90-ultracoinflip-1-8-x-26-2-the-best-coinflip-plugin-geyser-folia-support.130124/)) — integrate other plugins with the coinflip system.**
 
 [![Java](https://img.shields.io/badge/Java-8+-orange)](https://www.java.com/)
-[![Discord](https://img.shields.io/badge/Discord-Support-7289DA)](https://discord.gg/h7F7GysXCf)
+[![Discord](https://img.shields.io/badge/Discord-Support-7289DA)](https://discord.gg/GGDxDnpnDP)
 [![JitPack](https://img.shields.io/jitpack/version/com.github.hiiamken/UltraCoinFlip-API)](https://jitpack.io/#hiiamken/UltraCoinFlip-API)
 
 </div>
@@ -111,7 +111,7 @@ The `com.kstudio.ultracoinflip.api.*` package is frozen on the v5.x line — met
 
 ## Support
 
-- **Discord**: [discord.gg/h7F7GysXCf](https://discord.gg/h7F7GysXCf)
+- **Discord**: [discord.gg/GGDxDnpnDP](https://discord.gg/GGDxDnpnDP)
 - **Issues**: [GitHub Issues](https://github.com/hiiamken/UltraCoinFlip-API/issues)
 
 ---
